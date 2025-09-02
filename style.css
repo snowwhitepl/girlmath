@@ -1,0 +1,118 @@
+:root{
+    --bg-light:#f1ebec; /* jasne tło */
+    --bg-main:#d26a73; /* pas + tekst */
+    --accent:#b91f41; /* przycisk */
+    --overlap:0.11em; /* nachodzenie tytułu na pas */
+    }
+    
+    /* reset skrócony */
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+    margin:0;
+    background:var(--bg-light);
+    color:var(--bg-main);
+    font-family:Arial, sans-serif;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    }
+    
+    /* HERO + TYTUŁ */
+    .hero{
+    width:100%;
+    text-align:center;
+    padding:3.75rem 0 0; /* oddech nad tytułem */
+    background:var(--bg-light);
+    }
+    .title{
+    font-family:"Bodoni Moda", serif;
+    font-weight:500;
+    font-size:clamp(3rem,8vw,5rem);
+    line-height:.9;
+    letter-spacing:.02em;
+    color:var(--bg-main);
+    -webkit-text-stroke:1px var(--bg-main); /* wyraźne „t” */
+    margin:0;
+    transform:translateY(var(--overlap)); /* nachodzi na pas */
+    }
+    
+    /* RÓŻOWY PAS */
+    .band{
+    width:100%;
+    background:var(--bg-main);
+    padding:2.25rem 0 2.5rem; /* oddech nad/po formularzu */
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    }
+    
+    /* FORMULARZ — smukły, wyśrodkowany, bez tła */
+    #girlmath{
+    width:100%;
+    max-width:520px; /* szerokość formularza */
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+    }
+    
+    /* etykiety */
+    label{
+    width:100%;
+    margin:.55rem 0 .25rem;
+    font-weight:700;
+    color:#fff; /* na różowym pasie białe */
+    }
+    
+    /* pola */
+    input{
+    width:340px; /* smukłe pola */
+    max-width:80%;
+    padding:.5rem .65rem;
+    font-size:1rem;
+    border:1px solid #f7cbd0; /* delikatna ramka */
+    background:#fff;
+    outline:none;
+    border-radius:0;
+    text-align:center;
+    margin-bottom:.9rem;
+    }
+    
+    /* przycisk */
+    .btn{
+    margin-top:.6rem;
+    background:var(--accent);
+    color:#fff;
+    border:none;
+    padding:.65rem 1.25rem;
+    font-weight:700;
+    letter-spacing:.04em;
+    text-transform:uppercase;
+    cursor:pointer;
+    }
+    .btn:hover{opacity:.92}
+    
+    /* wynik */
+    .result{
+    margin-top:1rem;
+    color:#fff;
+    font-weight:700;
+    text-align:center;
+    }
+    
+    /* stopka */
+    .footer{
+    margin:1.8rem 0 .9rem;
+    color:var(--bg-main);
+    font-weight:700;
+    }
+    
+    /* RESPONSYWNOŚĆ */
+    @media (max-width:600px){
+    .title{font-size:2.6rem}
+    input{width:100%;max-width:92%}
+    #girlmath{max-width:90%}
+    }

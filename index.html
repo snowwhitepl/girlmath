@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>GIRLmath!</title>
+<!-- Bodoni Moda -->
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+<h1 class="title">GIRLmath!</h1>
+</header>
+
+<!-- RÓŻOWY PAS + FORMULARZ -->
+<section class="band">
+<form id="girlmath">
+<label for="price">Kwota zakupu (PLN)</label>
+<input id="price" type="number" inputmode="decimal" placeholder="np. 200">
+
+<label for="discount">Promka / rabat (%)</label>
+<input id="discount" type="number" inputmode="decimal" placeholder="np. 20">
+
+<label for="resale">Sprzedałam stare rzeczy (PLN)</label>
+<input id="resale" type="number" inputmode="decimal" placeholder="np. 50">
+
+<label for="uses">Ile razy założysz / użyjesz?</label>
+<input id="uses" type="number" inputmode="numeric" placeholder="np. 10">
+
+<button type="submit" class="btn">Przelicz ✦</button>
+</form>
+
+<p id="result" class="result" aria-live="polite"></p>
+</section>
+
+<footer class="footer">autor: anetaiwona.com</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
